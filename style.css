@@ -1,0 +1,887 @@
+.container {
+  display: flex;
+  height: 100vh;
+  align-items: flex-start;
+  /* padding-top: 40px; */
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 40px;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  height: 100vh;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background: url('https://images.unsplash.com/photo-1441974231531-c6227db76b6e') no-repeat center/cover;
+  z-index: -1;
+}
+
+.login-section {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-top: 40px;
+  padding: 32px;
+}
+
+h2 {
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+.signup {
+  font-size: 13px;
+  /* margin-left: 80px; */
+    color: #555;
+    text-align: center;
+}
+
+.signup a {
+  color: #000;
+  text-decoration: underline;
+}
+
+
+
+.left-panel {
+  width: 460px;
+  height: 690px;
+  background: #fff;
+  border-radius: 20px;
+  margin-left: 40px;
+  /* margin: 24px; */
+  padding: 28px 32px;
+  display: flex;
+  flex-direction: column;
+  /* background: rgba(255,255,255,0.95);
+  backdrop-filter: blur(10px); */
+   gap: 24px;
+  /* justify-content: space-between; */
+  box-shadow: 0 20px 60px rgba(0,0,0,0.2);
+}
+
+
+
+.social-login button img {
+  width: 18px;
+  height: auto;
+}
+
+
+
+/* .right-panel {
+  flex: 1;
+  position: relative;
+  background: url('https://images.unsplash.com/photo-1501785888041-af3ef285b470') no-repeat center/cover;
+} */
+
+.social-login {
+  display: flex;
+  gap: 12px;
+}
+
+.social-login button {
+  flex: 1;
+  padding: 10px;
+  border-radius: 24px;
+  border: 1px solid #ddd;
+  background: #fff;
+}
+
+.divider-login {
+  align-items: center;
+  text-align: center;
+  margin: 16px 0;
+  color: #aaa;
+  display: flex;
+}
+.divider-login::before,
+.divider-login::after {
+  content: "";
+  flex: 1;
+    height: 1px;
+  border-bottom: 1px solid #eee;
+}
+
+.divider-login span {
+  margin: 0 10px;
+}
+
+.email-btn {
+  width: 100%;
+  padding: 14px;
+  border-radius: 30px;
+  background: #f5f5f5;
+  border: none;
+   font-size: 14px;
+}
+
+@media (max-width: 768px) {
+  .container {
+    flex-direction: column;
+  }
+
+  .right-panel {
+    display: none;
+  }
+
+  .left-panel {
+    width: 100%;
+    margin: 0;
+    border-radius: 0;
+  }
+}
+
+
+button:hover {
+  background: #eee;
+  cursor: pointer;
+}
+
+
+button:focus {
+  outline: 2px solid #000;
+}
+
+left-panel {
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.logo {
+  font-weight: 600;
+  font-size: 20px;
+}
+.logo img {
+  width: 75%;
+  height: auto;
+}
+.contact {
+  font-size: 12px;
+  color: #444;
+}
+
+.login-section {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.login-section h2 {
+  font-size: 22px;
+  margin-bottom: 12px;
+}
+
+.social-login {
+  display: flex;
+  gap: 12px;
+}
+
+.social-login button {
+  flex: 1;
+  padding: 10px;
+  border-radius: 30px;
+  border: 1px solid #e5e5e5;
+  background: #fff;
+  transition: all 0.2s ease;
+}
+
+.social-login button:hover {
+  border-color: #bbb;
+}
+
+.divider {
+  display: flex;
+  align-items: center;
+  text-align: center;
+  color: #aaa;
+  font-size: 12px;
+}
+
+.divider::before,
+.divider::after {
+  content: "";
+  flex: 1;
+  border-bottom: 1px solid #eee;
+}
+
+.divider span {
+  margin: 0 10px;
+}
+
+.footer {
+  font-size: 11px;
+  color: #999;
+  margin-top: 120px;
+}
+
+.container {
+  height: 100vh;
+  display: flex;
+  align-items: center;   /* vertical center */
+}
+
+.email-login-page {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.email-login-page::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background: url('https://images.unsplash.com/photo-1441974231531-c6227db76b6e') no-repeat center/cover;
+  z-index: -2;
+}
+
+.email-login-page::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.35);
+  z-index: -1;
+}
+
+.email-container {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+}
+
+.email-card {
+  width: 460px;
+  margin-left: 40px;
+  padding: 28px 32px;
+  height: 690px;
+  background: rgba(255,255,255,0.95);
+  backdrop-filter: blur(10px);
+
+  border-radius: 20px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+
+  box-shadow: 0 20px 60px rgba(0,0,0,0.2);
+}
+
+.email-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.email-logo img {
+  font-weight: 600;
+  font-size: 18px;
+  width:75%
+}
+
+.email-contact {
+  font-size: 12px;
+  color: #444;
+}
+.email-login-section {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-top: 40px;
+    padding: 32px;
+}
+
+.email-login-section h2 {
+  font-size: 22px;
+}
+
+.email-input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.email-input-group input {
+  padding: 12px 14px;
+  border-radius: 8px;
+  border: 1px solid #e5e5e5;
+  background: #fafafa;
+  font-size: 14px;
+}
+
+.email-input-group input:focus {
+  outline: none;
+  border-color: #000;
+  background: #fff;
+}
+
+.email-forgot {
+  font-size: 12px;
+  text-decoration: underline;
+  color: #555;
+  width: fit-content;
+}
+
+.email-login-btn {
+  padding: 12px;
+  border-radius: 24px;
+  background: #000;
+  color: #fff;
+  border: none;
+  font-size: 14px;
+}
+
+.email-login-btn:hover {
+  opacity: 0.9;
+  cursor: pointer;
+}
+
+.email-divider {
+  display: flex;
+  align-items: center;
+  font-size: 12px;
+  color: #aaa;
+}
+
+.email-divider::before,
+.email-divider::after {
+  content: "";
+  flex: 1;
+  border-bottom: 1px solid #eee;
+}
+
+.email-divider span {
+  margin: 0 10px;
+}
+
+
+.email-social-login {
+  display: flex;
+  gap: 12px;
+}
+
+.email-social-login button {
+  flex: 1;
+  padding: 10px;
+  border-radius: 24px;
+  border: 1px solid #e5e5e5;
+  background: #fff;
+}
+
+.email-social-login button img {
+  width: 18px;
+  height: auto;
+}
+
+.email-signup {
+  text-align: center;
+  font-size: 13px;
+  color: #555;
+}
+
+.email-signup a {
+  color: #000;
+  text-decoration: underline;
+}
+
+.email-footer {
+  font-size: 11px;
+  color: #999;
+  margin-top: 50px;
+}
+
+.otp-page {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.otp-resend {
+  text-align: center;
+  font-size: 13px;
+  color: #555;
+      text-align: left;
+}
+
+.otp-resend a {
+  color: #000;
+  text-decoration: underline;
+}
+
+.otp-page::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background: url('https://images.unsplash.com/photo-1441974231531-c6227db76b6e') no-repeat center/cover;
+  z-index: -2;
+}
+
+.otp-page::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.35);
+  z-index: -1;
+}
+
+.otp-container {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+}
+
+.otp-card {
+  width: 460px;
+  margin-left: 40px;
+  padding: 28px 32px;
+  height: 690px;
+  background: rgba(255,255,255,0.95);
+  backdrop-filter: blur(10px);
+
+  border-radius: 20px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+
+  box-shadow: 0 20px 60px rgba(0,0,0,0.2);
+}
+
+.otp-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.otp-logo {
+  font-weight: 600;
+  font-size: 18px;
+}
+
+.otp-contact {
+  font-size: 12px;
+  color: #444;
+}
+
+.otp-content {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+      padding: 32px;
+    margin-top: 40px;
+}
+
+.otp-content h2 {
+  font-size: 22px;
+  margin-bottom: 4px;
+}
+
+.otp-subtext {
+  font-size: 13px;
+  color: #666;
+}
+
+.otp-inputs {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.otp-inputs input {
+  width: 42px;
+  height: 48px;
+  text-align: center;
+  font-size: 18px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  background: #fafafa;
+}
+
+.otp-inputs input:focus {
+  outline: none;
+  border-color: #000;
+  background: #fff;
+}
+
+.otp-trust {
+  font-size: 13px;
+  color: #555;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.otp-trust {
+  font-size: 13px;
+  color: #555;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.otp-verify-btn {
+  margin-top: 10px;
+  padding: 12px;
+  border-radius: 24px;
+  background: #000;
+  color: #fff;
+  border: none;
+  font-size: 14px;
+}
+
+.otp-verify-btn:hover {
+  opacity: 0.9;
+  cursor: pointer;
+}
+
+.otp-footer {
+  font-size: 11px;
+  color: #999;
+  margin-top: 120px;
+}
+
+@media (max-width: 768px) {
+
+  body {
+    margin: 0;
+    background: #000;
+  }
+
+  .container {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    justify-content: flex-end;
+  }
+
+  
+
+  .mobile-logo {
+    color: white;
+    font-size: 32px;
+    font-weight: 600;
+        position: absolute;
+    top: 40%; 
+    left: 50%;
+    transform: translate(-50%, -50%);
+  }
+
+
+
+
+  .left-panel {
+    width: 100%;
+    height: 55%;
+    background: #f5f5f5;
+    border-radius: 20px 20px 0 0;
+    padding: 20px;
+    box-sizing: border-box;
+  }
+
+  .header {
+    display: none;
+  }
+
+ 
+  .login-section {
+    text-align: center;
+    margin-top: 0px;
+  }
+
+  
+  .social-login {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+  }
+
+  .social-login button {
+    flex: 1;
+  }
+
+
+  .divider {
+    margin: 16px 0;
+  }
+
+  
+  .email-btn {
+    width: 100%;
+    border: 1px solid #e5e5e5;
+    background: #ffffff;
+  }
+
+ 
+  .signup,
+  .footer {
+    text-align: center;
+    margin-top: 0px;
+  }
+
+}
+
+@media (max-width: 768px) {
+  .right-panel {
+    display: none;
+  }
+}
+
+@media (max-width: 768px) {
+
+
+
+  .email-login-page::before {
+  /* content: "";
+  position: fixed; */
+  background: none !important;
+    background-image: none !important;
+  /* inset: 0;
+  background: url('https://images.unsplash.com/photo-1441974231531-c6227db76b6e') no-repeat center/cover;
+  z-index: -2; */
+}
+
+ 
+  .email-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    padding: 0;
+  }
+
+ 
+  .email-card {
+    width: 100%;
+    height: 100vh;
+    border-radius: 20px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
+    background: #f5f5f5;
+    box-shadow: 0 0 30px rgba(0,0,0,0.2);
+    margin-left: 0px;
+  }
+
+  
+  .email-header {
+    text-align: center;
+    margin-bottom: 20px;
+  }
+
+  .email-header .logo {
+    font-size: 28px;
+    font-weight: 600;
+  }
+
+  
+  .email-login-section {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    margin-top: 10px;
+  }
+
+
+  .email-input-group input {
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+  }
+
+  
+  .email-forgot {
+    font-size: 13px;
+    text-decoration: underline;
+    align-self: flex-start;
+  }
+
+
+  .email-login-btn {
+    width: 100%;
+    padding: 14px;
+    border-radius: 25px;
+    background: #000;
+    color: #fff;
+    border: none;
+    font-size: 16px;
+  }
+
+  
+  .email-divider {
+    display: flex;
+    align-items: center;
+    margin: 16px 0;
+    color: #aaa;
+    font-size: 12px;
+  }
+
+  .email-divider::before,
+  .email-divider::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: #ddd;
+  }
+
+  .email-divider span {
+    margin: 0 10px;
+  }
+
+  
+  .email-social-login {
+    display: flex;
+    gap: 10px;
+  }
+
+  .email-social-login button {
+    flex: 1;
+    border-radius: 25px;
+    padding: 10px;
+  }
+
+
+  .email-signup {
+    text-align: center;
+  }
+
+
+  .email-footer {
+    margin-top: auto;
+    text-align: center;
+    font-size: 12px;
+    color: #888;
+  }
+
+}
+
+@media (max-width: 768px) {
+
+  
+  body,
+  .otp-page,
+  .otp-container {
+    background: #000; 
+  }
+
+  
+  .otp-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+  }
+
+  
+  .otp-card {
+    width: 100%;
+    height: 100vh;
+    background: #f5f5f5;
+    border-radius: 20px;
+    padding: 24px 20px;
+    box-sizing: border-box;
+    margin-left: 0px;
+
+    display: flex;
+    flex-direction: column;
+  }
+
+  
+  .otp-header {
+    text-align: center;
+    margin-bottom: 20px;
+  }
+
+  .otp-header .logo {
+    font-size: 28px;
+    font-weight: 600;
+  }
+
+
+  .otp-content {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+
+  .otp-content h2 {
+    font-size: 16px;
+    font-weight: 500;
+  }
+
+  .otp-content p {
+    font-size: 13px;
+    color: #666;
+  }
+
+  
+  .otp-inputs {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    margin: 10px 0;
+  }
+
+  .otp-inputs input {
+    width: 40px;
+    height: 48px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    text-align: center;
+    font-size: 18px;
+  }
+
+  
+  .otp-inputs input:focus {
+    outline: none;
+    border: 2px solid #000;
+  }
+
+ 
+  .otp-trust {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 13px;
+    justify-content: flex-start;
+  }
+
+  /* Resend link */
+  .otp-resend {
+    font-size: 13px;
+  }
+
+  .otp-resend a {
+    text-decoration: underline;
+    color: #000;
+  }
+
+  
+  .otp-btn {
+    width: 100%;
+    padding: 14px;
+    border-radius: 25px;
+    background: #000;
+    color: #fff;
+    border: none;
+    font-size: 16px;
+    margin-top: 10px;
+  }
+
+  
+  .otp-footer {
+    margin-top: auto;
+    text-align: center;
+    font-size: 12px;
+    color: #888;
+  }
+
+}
